@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PAWRO — Canadian Dog Walk GPS &amp; Turf Map</title>
+    <link rel="icon" type="image/png" href="./icon.png" />
+    <style>
+      :root {
+        --ink: #0f172a;
+        --muted: #475569;
+        --accent: #059669;
+        --border: #e2e8f0;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "PingFang SC", sans-serif;
+        background: #f8fafc;
+        color: var(--ink);
+        line-height: 1.65;
+      }
+      .hero {
+        background: linear-gradient(135deg, #0f1c19 0%, #134e4a 100%);
+        color: #fff;
+        padding: 56px 20px 48px;
+        text-align: center;
+      }
+      .app-icon {
+        width: 88px;
+        height: 88px;
+        border-radius: 22px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+        margin-bottom: 16px;
+      }
+      h1 { margin: 0 0 8px; font-size: 32px; font-weight: 800; letter-spacing: -0.02em; }
+      .tagline { margin: 0 auto 24px; max-width: 520px; color: #cbd5e1; font-size: 16px; }
+      .actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+      .btn {
+        display: inline-block;
+        padding: 11px 20px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 14px;
+      }
+      .btn-primary { background: #10b981; color: #052e16; }
+      .btn-ghost { background: rgba(255, 255, 255, 0.14); color: #fff; border: 1px solid rgba(255, 255, 255, 0.22); }
+      main { max-width: 760px; margin: -20px auto 52px; padding: 0 16px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+      .card {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 22px;
+        box-shadow: 0 6px 24px rgba(15, 23, 42, 0.05);
+      }
+      .card h2 { margin: 0 0 6px; font-size: 16px; }
+      .card p { margin: 0; font-size: 14px; color: var(--muted); }
+      footer { text-align: center; color: #94a3b8; font-size: 13px; padding: 8px 16px 40px; }
+      footer a { color: var(--accent); text-decoration: none; margin: 0 8px; }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <img class="app-icon" src="./icon.png" alt="PAWRO App Icon" />
+      <h1>PAWRO</h1>
+      <p class="tagline">
+        Turn every daily dog walk across Canada into a neighborhood territory loop — with lock-screen GPS tracking, live weather advisories, and breed-specific canine energy stats.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./support.html">Support &amp; FAQ</a>
+        <a class="btn btn-ghost" href="./privacy.html">Privacy Policy &amp; Terms</a>
+      </div>
+    </section>
+
+    <main>
+      <div class="grid">
+        <div class="card">
+          <h2>🗺️ Real Street Turf Loops</h2>
+          <p>Walk a closed neighborhood loop with live GPS snapping and lock-screen background tracking to claim blocks for your dog.</p>
+        </div>
+        <div class="card">
+          <h2>❄️ Built for Canada</h2>
+          <p>Live local weather, wind chill, and icy pavement / road salt advisories plus official municipal off-leash dog parks.</p>
+        </div>
+        <div class="card">
+          <h2>🛡️ Privacy First</h2>
+          <p>Built-in 100m–300m Home Privacy Zone, zero ad tracking, Canada Central hosting, and one-tap in-app account deletion.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2026 PAWRO Canada ·
+      <a href="./privacy.html">Privacy Policy</a> ·
+      <a href="./privacy.html#terms">Terms of Service</a> ·
+      <a href="./support.html">Support</a>
+    </footer>
+  </body>
+</html>
